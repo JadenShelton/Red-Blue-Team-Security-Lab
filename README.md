@@ -35,7 +35,7 @@ The project demonstrates real-world methodology, evidence-based reporting, and a
 
 ---
 
-## 🛠️ Skills Demonstrated
+## Skills Demonstrated
 
 - Network reconnaissance & service enumeration
 - Credential exposure and access validation
@@ -47,7 +47,7 @@ The project demonstrates real-world methodology, evidence-based reporting, and a
 
 ---
 
-## 🧪 Lab Environment
+## Lab Environment
 
 - Containerized vulnerable services
 - Decoy infrastructure for attacker observation
@@ -56,7 +56,7 @@ The project demonstrates real-world methodology, evidence-based reporting, and a
 
 ---
 
-## 📌 Why This Matters
+## Conclusion
 
 These projects demonstrate not only **how systems are compromised**, but **how defenders detect, analyze, and respond**—a full lifecycle view valued in security engineering, SOC, and infrastructure roles.
 
